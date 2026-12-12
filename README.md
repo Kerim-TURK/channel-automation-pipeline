@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)
 
-[![28-second overview of the pipeline - click to play](docs/media/overview.jpg)](docs/media/overview.mp4)
+[![28-second overview of the pipeline - click to play](docs/media/overview.jpg)](https://cdn.jsdelivr.net/gh/Kerim-TURK/channel-automation-pipeline@50f62597acace2632ff1b0990ed4ef4f191d0382/docs/media/overview.mp4)
 
 *28-second overview (with narration). Click to play.*
 
@@ -27,7 +27,7 @@ the first one is built entirely from AI-generated images. Click a picture to pla
 
 | History for sleep | Space history | Wilderness mysteries |
 |:---:|:---:|:---:|
-| [![How Did Vikings Sleep in a Longhouse](docs/media/demo_vikings.jpg)](docs/media/demo_vikings.mp4) | [![Voyager 2: The Spacecraft That Visited All Four Outer Planets](docs/media/demo_voyager.jpg)](docs/media/demo_voyager.mp4) | [![5 Hardest To Explain Missing Person Cases in National Parks](docs/media/demo_missing411.jpg)](docs/media/demo_missing411.mp4) |
+| [![How Did Vikings Sleep in a Longhouse](docs/media/demo_vikings.jpg)](https://cdn.jsdelivr.net/gh/Kerim-TURK/channel-automation-pipeline@50f62597acace2632ff1b0990ed4ef4f191d0382/docs/media/demo_vikings.mp4) | [![Voyager 2: The Spacecraft That Visited All Four Outer Planets](docs/media/demo_voyager.jpg)](https://cdn.jsdelivr.net/gh/Kerim-TURK/channel-automation-pipeline@50f62597acace2632ff1b0990ed4ef4f191d0382/docs/media/demo_voyager.mp4) | [![5 Hardest To Explain Missing Person Cases in National Parks](docs/media/demo_missing411.jpg)](https://cdn.jsdelivr.net/gh/Kerim-TURK/channel-automation-pipeline@50f62597acace2632ff1b0990ed4ef4f191d0382/docs/media/demo_missing411.mp4) |
 | **AI-generated images** (GPT Image), one per scene, with drifting embers and calm narration | **Stock footage** matched scene by scene to the narration | **Stock footage**, blurred silent reveal into aerial landscapes |
 
 ## Layout
