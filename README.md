@@ -2,9 +2,9 @@
 
 ![Python](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)
 
-[![28-second overview of the pipeline - click to play](docs/media/overview.jpg)](https://cdn.jsdelivr.net/gh/Kerim-TURK/channel-automation-pipeline@50f62597acace2632ff1b0990ed4ef4f191d0382/docs/media/overview.mp4)
+[![34-second overview of the pipeline - click to play](docs/media/overview.jpg)](https://cdn.jsdelivr.net/gh/Kerim-TURK/channel-automation-pipeline@50f62597acace2632ff1b0990ed4ef4f191d0382/docs/media/overview.mp4)
 
-*28-second overview (with narration). Click to play.*
+*34-second overview (with narration). Click to play.*
 
 An end-to-end pipeline for faceless documentary-style YouTube channels: it
 researches a real topic with live web search, writes a narrated script,
@@ -18,6 +18,23 @@ Turkish-language psychology channel). Everything they had in common is in
 `pipeline/core/`; everything that made each one *itself* is one file per
 channel. Most of the code comments say which real failure a line exists for
 - read them before deleting anything.
+
+## How it is different
+
+Most AI video tools turn a prompt into one short clip. This pipeline runs a
+whole channel, week after week:
+
+| | Typical AI video tools | This pipeline |
+|---|---|---|
+| **Output** | One short clip at a time | Long-form episodes (~15 min) for whole channels, several in parallel |
+| **Facts** | Whatever the model remembers | Live web research; the brief must cite real source URLs |
+| **Repetition** | Nothing stops the same story twice | Topic memory: the same event under a new title is caught and skipped |
+| **Script quality** | One prompt, take it or leave it | Code-level checks (length, pauses, clichés, openings) with corrective retries |
+| **Publishing** | You download and upload by hand | Audio check, thumbnail, playlist and a private, scheduled upload |
+| **Ownership** | Subscription, their servers | Runs on your machine, MIT licence; you pay only the API calls you make |
+
+It is not a prototype: five channels ran on it in production, and the code
+comments record the failures that shaped it.
 
 ## Demos
 
