@@ -1,10 +1,10 @@
 # YouTube Channel Automation Pipeline
 
-![Python](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)
+![Python](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white) ![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)
 
-[![34-second overview of the pipeline - click to play](docs/media/overview.jpg)](https://cdn.jsdelivr.net/gh/Kerim-TURK/channel-automation-pipeline@670230da6cba672e04adc1f4052824343ddd2f7d/docs/media/overview.mp4)
+[![39-second overview of the pipeline - click to play](docs/media/overview.jpg)](https://cdn.jsdelivr.net/gh/Kerim-TURK/channel-automation-pipeline@670230da6cba672e04adc1f4052824343ddd2f7d/docs/media/overview.mp4)
 
-*34-second overview (with narration). Click to play.*
+*39-second overview (with narration). Click to play.*
 
 An end-to-end pipeline for faceless documentary-style YouTube channels: it
 researches a real topic with live web search, writes a narrated script,
@@ -31,7 +31,7 @@ whole channel, week after week:
 | **Repetition** | Nothing stops the same story twice | Topic memory: the same event under a new title is caught and skipped |
 | **Script quality** | One prompt, take it or leave it | Code-level checks (length, pauses, clichés, openings) with corrective retries |
 | **Publishing** | You download and upload by hand | Audio check, thumbnail, playlist and a private, scheduled upload |
-| **Ownership** | Subscription, their servers | Runs on your machine, MIT licence; you pay only the API calls you make |
+| **Ownership** | Subscription, their servers | Runs on your machine, open source (AGPL-3.0); you pay only the API calls you make |
 
 It is not a prototype: five channels ran on it in production, and the code
 comments record the failures that shaped it.
@@ -133,7 +133,13 @@ python tools/selftest.py        # offline, free
 
 ## License
 
-MIT - see [LICENSE](LICENSE). The `engine/` folder is
+[AGPL-3.0](LICENSE), with one added term: keep the credit
+"Based on Channel Automation Pipeline by Kerim TURK" and a link to this repository in any copy,
+fork or service built on it. Running it for your own channels needs no permission, and the
+videos you make are yours. Want to use it in a closed-source product? A commercial licence is
+available - open an issue. Details in [NOTICE.md](NOTICE.md).
+
+Releases up to v1.0.0 were MIT and stay MIT. The `engine/` folder is
 [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) (MIT) with
 local modifications; see [NOTICE.md](NOTICE.md). No music and no proprietary
 fonts are included.

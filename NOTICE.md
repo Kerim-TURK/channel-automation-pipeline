@@ -1,3 +1,38 @@
+Copyright and licence
+=====================
+
+Channel Automation Pipeline
+Copyright (C) 2026 Kerim TURK - https://github.com/Kerim-TURK/channel-automation-pipeline
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU Affero General Public License as published by the
+Free Software Foundation, version 3 (see LICENSE), with the additional term
+below.
+
+Additional term (AGPL-3.0 section 7(b)) - attribution
+-----------------------------------------------------
+Any copy, modified version or network service based on this program must
+keep, in its documentation and in its "about" or credits screen (if it has
+one), the notice:
+
+    Based on Channel Automation Pipeline by Kerim TURK
+    https://github.com/Kerim-TURK/channel-automation-pipeline
+
+Running the pipeline for your own YouTube channels needs no permission, and
+the videos it produces are yours; they do not have to carry this notice.
+
+Commercial licence
+------------------
+If you want to use this code in a closed-source product or service without
+the AGPL obligations, a separate commercial licence is available. Open an
+issue on the repository to get in touch.
+
+Earlier releases
+----------------
+Releases up to and including v1.0.0 were published under the MIT License and
+stay available under it.
+
+
 Third-Party Notices
 ===================
 
