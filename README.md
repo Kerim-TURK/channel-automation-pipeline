@@ -1,4 +1,4 @@
-# Channel Automation Pipeline
+# YouTube Channel Automation Pipeline
 
 ![Python](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)
 
