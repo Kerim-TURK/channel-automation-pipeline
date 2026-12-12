@@ -1,0 +1,20 @@
+# Dependencies for the pipeline (pipeline/ and tools/). Install with:
+#   python -m pip install -r pipeline/requirements.txt
+#
+# The MoneyPrinterTurbo engine (engine/) has its OWN requirements.txt and needs
+# Python 3.11. A "Portable Windows" engine build already carries its own
+# Python with everything installed - then only this file goes into your normal
+# Python (3.11 or newer).
+
+openai>=1.50.0                  # OpenAI + xAI (OpenAI-compatible API) + thumbnail images
+google-genai>=0.3.0             # Google Gemini (research with Google Search grounding)
+python-docx>=1.1.0              # narration scripts and THUMBNAIL INFO docs
+Pillow>=10.0.0                  # thumbnails (resize, JPEG, logo overlay)
+numpy>=1.24.0                   # logo chroma key, slide-mode audio pauses
+requests>=2.31.0                # slide mode (ElevenLabs timestamps)
+tzdata>=2024.1                  # time zones for scheduling - Windows has no tz database of its own
+
+# YouTube upload (step 4) and the read-only analytics tool
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0

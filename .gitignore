@@ -1,0 +1,29 @@
+# Secrets - never commit or share these
+engine/config.toml
+engine/config.toml.bak
+channels/*/youtube_client_secret.json
+channels/*/youtube_token.json
+channels/*/analytics_token.json
+
+# Each channel's memory (topic registry, histories, cost log) - belongs to
+# that channel, not to the template
+channels/*/state/
+
+# Working files and logs
+workspace/
+logs/
+engine/storage/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Release build output
+_build/
+*.zip
