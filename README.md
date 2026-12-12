@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white) ![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)
 
-[![39-second overview of the pipeline - click to play](docs/media/overview.jpg)](https://cdn.jsdelivr.net/gh/Kerim-TURK/channel-automation-pipeline@670230da6cba672e04adc1f4052824343ddd2f7d/docs/media/overview.mp4)
+[![39-second overview of the pipeline - click to play](docs/media/overview.jpg)](https://cdn.jsdelivr.net/gh/Kerim-TURK/channel-automation-pipeline@bcd7f1a86365b1c8c5b4f0675d71815b1eebc79d/docs/media/overview.mp4)
 
 *39-second overview (with narration). Click to play.*
 
